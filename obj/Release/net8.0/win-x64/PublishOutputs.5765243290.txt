@@ -1,0 +1,2 @@
+C:\project\UkraineTimeline\bin\Release\net8.0\UkraineTimeline.pdb
+C:\project\UkraineTimeline\bin\Release\net8.0\UkraineTimeline.exe

@@ -1,0 +1,14 @@
+C:\project\UkraineTimeline\bin\Debug\net8.0\UkraineTimeline.exe
+C:\project\UkraineTimeline\bin\Debug\net8.0\UkraineTimeline.deps.json
+C:\project\UkraineTimeline\bin\Debug\net8.0\UkraineTimeline.runtimeconfig.json
+C:\project\UkraineTimeline\bin\Debug\net8.0\UkraineTimeline.dll
+C:\project\UkraineTimeline\bin\Debug\net8.0\UkraineTimeline.pdb
+C:\project\UkraineTimeline\obj\Debug\net8.0\UkraineTimeline.GeneratedMSBuildEditorConfig.editorconfig
+C:\project\UkraineTimeline\obj\Debug\net8.0\UkraineTimeline.AssemblyInfoInputs.cache
+C:\project\UkraineTimeline\obj\Debug\net8.0\UkraineTimeline.AssemblyInfo.cs
+C:\project\UkraineTimeline\obj\Debug\net8.0\UkraineTimeline.csproj.CoreCompileInputs.cache
+C:\project\UkraineTimeline\obj\Debug\net8.0\UkraineTimeline.dll
+C:\project\UkraineTimeline\obj\Debug\net8.0\refint\UkraineTimeline.dll
+C:\project\UkraineTimeline\obj\Debug\net8.0\UkraineTimeline.pdb
+C:\project\UkraineTimeline\obj\Debug\net8.0\UkraineTimeline.genruntimeconfig.cache
+C:\project\UkraineTimeline\obj\Debug\net8.0\ref\UkraineTimeline.dll
